@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schemas.kicad.org/drc.v1.json",
+  "coordinate_units": "mm",
+  "kicad_version": "demo",
+  "source": "demo_board.kicad_pcb",
+  "violations": [
+    {"type": "clearance", "severity": "error", "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1200 mm)",
+     "items": [{"description": "Track [SDA] on F.Cu", "pos": {"x": 101.2, "y": 55.3}, "uuid": "b1"},
+               {"description": "Pad 3 [GND] of U1", "pos": {"x": 101.4, "y": 55.4}, "uuid": "b2"}]},
+    {"type": "clearance", "severity": "error", "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)",
+     "items": [{"description": "Via [+3V3] on F.Cu - B.Cu", "pos": {"x": 80.0, "y": 60.0}, "uuid": "b3"},
+               {"description": "Track [GND] on B.Cu", "pos": {"x": 80.1, "y": 60.1}, "uuid": "b4"}]},
+    {"type": "track_width", "severity": "error", "description": "Track width (min 0.2000 mm; actual 0.1500 mm)",
+     "items": [{"description": "Track [SCL] on F.Cu", "pos": {"x": 70.0, "y": 45.0}, "uuid": "b5"}]},
+    {"type": "silk_over_copper", "severity": "warning", "description": "Silkscreen overlap with exposed copper",
+     "items": [{"description": "Reference field of R2", "pos": {"x": 40.0, "y": 30.0}, "uuid": "b6"}]},
+    {"type": "silk_overlap", "severity": "warning", "description": "Silkscreen overlap",
+     "items": [{"description": "Reference field of C3", "pos": {"x": 42.0, "y": 31.0}, "uuid": "b7"}]},
+    {"type": "custom_rule", "severity": "warning", "description": "Track width too narrow for the custom current rule",
+     "items": [{"description": "Track [+5V] on F.Cu", "pos": {"x": 20.0, "y": 20.0}, "uuid": "b8"}]}
+  ],
+  "unconnected_items": [
+    {"type": "unconnected_items", "severity": "error", "description": "Missing connection between items",
+     "items": [{"description": "Pad 2 [ADC_IN] of J1", "pos": {"x": 10.0, "y": 12.0}, "uuid": "b9"},
+               {"description": "Pad 1 [ADC_IN] of R4", "pos": {"x": 25.0, "y": 12.0}, "uuid": "b10"}]}
+  ],
+  "schematic_parity": []
+}

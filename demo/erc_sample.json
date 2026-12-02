@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.kicad.org/erc.v1.json",
+  "coordinate_units": "mm",
+  "kicad_version": "demo",
+  "source": "demo_board.kicad_sch",
+  "sheets": [
+    {
+      "path": "/",
+      "uuid_path": "/00000000",
+      "violations": [
+        {"type": "pin_not_connected", "severity": "error", "description": "Pin not connected",
+         "items": [{"description": "Symbol U1 Pin 7 [Input, Line, Unconnected]", "pos": {"x": 120.5, "y": 80.0}, "uuid": "a1"}]},
+        {"type": "pin_not_connected", "severity": "error", "description": "Pin not connected",
+         "items": [{"description": "Symbol U1 Pin 8 [Input, Line, Unconnected]", "pos": {"x": 120.5, "y": 82.5}, "uuid": "a2"}]},
+        {"type": "power_pin_not_driven", "severity": "error", "description": "Input Power pin not driven by any Output Power pins",
+         "items": [{"description": "Symbol U2 Pin 1 [Power input, Line]", "pos": {"x": 60.0, "y": 40.0}, "uuid": "a3"}]},
+        {"type": "label_dangling", "severity": "error", "description": "Label not connected to anything",
+         "items": [{"description": "Label 'ADC_IN'", "pos": {"x": 30.0, "y": 70.0}, "uuid": "a4"}]},
+        {"type": "lib_symbol_mismatch", "severity": "warning", "description": "Symbol 'R' doesn't match copy in library 'Device'",
+         "items": [{"description": "Symbol R3 [R]", "pos": {"x": 90.0, "y": 55.0}, "uuid": "a5"}]},
+        {"type": "simulation_model_issue", "severity": "warning", "description": "No simulation model assigned",
+         "items": [{"description": "Symbol C1 [C]", "pos": {"x": 50.0, "y": 90.0}, "uuid": "a6"}]}
+      ]
+    }
+  ]
+}
